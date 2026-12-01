@@ -3,7 +3,7 @@
 
 # Samin Yasar
 
-### Full Stack Engineer · Backend & Infrastructure · Tech Enthusiast
+### Software Engineer · Backend & Infrastructure · Tech Enthusiast
 
 Building scalable web and mobile applications,  
 productizing ideas, and solving real-world problems.
@@ -22,13 +22,13 @@ productizing ideas, and solving real-world problems.
 
 ### A little about me
 
-I'm a full stack JavaScript developer based in Dhaka, Bangladesh.
+I'm a software engineer based in Dhaka, Bangladesh.
 
 I started teaching myself to code in 2020, began on the frontend, and gradually found my way into backend engineering, system design, and cloud infrastructure.
 
 Currently, I'm designing modular, high-performance backend services and the production infrastructure around them: containers, CI/CD, caching, and background jobs.
 
-Full Stack Engineer at **Nexaus Cloud**.
+Software Engineer at **Nexaus Cloud**.
 
 I mostly work with TypeScript, React, Next.js, NestJS, and PostgreSQL, and I enjoy understanding how things work under the hood, from the first line of code to the server it runs on.
 
@@ -36,7 +36,7 @@ I mostly work with TypeScript, React, Next.js, NestJS, and PostgreSQL, and I enj
 
 <div align="center">
 
-<img src="./assets/developer.svg" width="100%" alt="developer.ts: Samin Yasar, Full Stack Engineer at Nexaus Cloud, with the languages, frameworks, databases and DevOps tools he works with"/>
+<img src="./assets/developer.svg" width="100%" alt="developer.ts: Samin Yasar, Software Engineer at Nexaus Cloud, with the languages, frameworks, databases and DevOps tools he works with"/>
 
 *Learn. Build. Ship. Repeat.*
 
