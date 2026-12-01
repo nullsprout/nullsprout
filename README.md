@@ -28,7 +28,7 @@ I started teaching myself to code in 2020, began on the frontend, and gradually 
 
 Currently, I'm designing modular, high-performance backend services and the production infrastructure around them: containers, CI/CD, caching, and background jobs.
 
-Software Engineer at **Nexaus Cloud**.
+Currently working as a Software Engineer at [**Nexaus Cloud**](https://nexaus.cloud) and [**Rubric Labs**](https://rubriclabs.co/).
 
 I mostly work with TypeScript, React, Next.js, NestJS, and PostgreSQL, and I enjoy understanding how things work under the hood, from the first line of code to the server it runs on.
 
@@ -36,7 +36,7 @@ I mostly work with TypeScript, React, Next.js, NestJS, and PostgreSQL, and I enj
 
 <div align="center">
 
-<img src="./assets/developer.svg" width="100%" alt="developer.ts: Samin Yasar, Software Engineer at Nexaus Cloud, with the languages, frameworks, databases and DevOps tools he works with"/>
+<img src="./assets/developer.svg" width="100%" alt="developer.ts: Samin Yasar, Software Engineer at Nexaus Cloud and Rubric Labs, with the languages, frameworks, databases and DevOps tools he works with"/>
 
 *Learn. Build. Ship. Repeat.*
 

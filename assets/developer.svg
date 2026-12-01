@@ -15,7 +15,7 @@
 <text class="ln" x="44" y="143">4</text>
 <text x="64" y="143" xml:space="preserve"><tspan fill="#c0caf5">  </tspan><tspan fill="#73daca">role</tspan><tspan fill="#89ddff">: </tspan><tspan fill="#9ece6a">'Software Engineer'</tspan><tspan fill="#89ddff">,</tspan></text>
 <text class="ln" x="44" y="166">5</text>
-<text x="64" y="166" xml:space="preserve"><tspan fill="#c0caf5">  </tspan><tspan fill="#73daca">company</tspan><tspan fill="#89ddff">: </tspan><tspan fill="#9ece6a">'Nexaus Cloud'</tspan><tspan fill="#89ddff">,</tspan></text>
+<text x="64" y="166" xml:space="preserve"><tspan fill="#c0caf5">  </tspan><tspan fill="#73daca">companies</tspan><tspan fill="#89ddff">: [</tspan><tspan fill="#9ece6a">'Nexaus Cloud'</tspan><tspan fill="#89ddff">, </tspan><tspan fill="#9ece6a">'Rubric Labs'</tspan><tspan fill="#89ddff">],</tspan></text>
 <text class="ln" x="44" y="189">6</text>
 <text x="64" y="189" xml:space="preserve"><tspan fill="#c0caf5">  </tspan><tspan fill="#73daca">location</tspan><tspan fill="#89ddff">: </tspan><tspan fill="#9ece6a">'Dhaka, Bangladesh'</tspan><tspan fill="#89ddff">,</tspan></text>
 <text class="ln" x="44" y="212">7</text>
