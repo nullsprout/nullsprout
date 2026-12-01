@@ -95,7 +95,7 @@ I mostly work with TypeScript, React, Next.js, NestJS, and PostgreSQL, and I enj
 <br/>
 
 <!-- Second row: Streak -->
-<img src="https://streak-stats.demolab.com?user=nullsprout&theme=tokyonight&hide_border=true" width="80%" alt="GitHub Contribution Streak"/>
+<img src="https://streak-stats.demolab.com?user=nullsprout&theme=tokyonight&hide_border=true&v=2" width="80%" alt="GitHub Contribution Streak"/>
 
 </div>
 
