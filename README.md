@@ -24,7 +24,7 @@ productizing ideas, and solving real-world problems.
 
 I'm a software engineer based in Dhaka, Bangladesh.
 
-I started teaching myself to code in 2020, began on the frontend, and gradually found my way into backend engineering, system design, and cloud infrastructure.
+I started teaching myself to code in 2020, started out on the frontend, and gradually found my way into backend engineering, system design, and cloud infrastructure.
 
 Currently, I'm designing modular, high-performance backend services and the production infrastructure around them: containers, CI/CD, caching, and background jobs.
 
